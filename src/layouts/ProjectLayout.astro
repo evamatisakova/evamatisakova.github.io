@@ -2,11 +2,11 @@
 import Layout from './Layout.astro';
 import Navbar from '../components/Navbar.astro';
 
-const {title, img, navColor, navBackground} = Astro.props
+const {title, description, keywords, img, navColor, navBackground} = Astro.props
 ---
 
 <Layout
-    {...{title}}
+    {...{title, description, keywords}}
 >
     <header class="project" id="header">
         <img class="main" src={img.src} alt={img.alt}/>

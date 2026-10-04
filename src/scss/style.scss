@@ -270,7 +270,7 @@ main.project {
   padding-top: 7rem;
 
   h1 {
-    font-size: 3rem;
+    font-size: clamp(2.2rem, 12vw, 3rem);
     @media (min-width: $breakpoint-tablet) {
       font-size: 8vw;
       margin-bottom: 4rem;
