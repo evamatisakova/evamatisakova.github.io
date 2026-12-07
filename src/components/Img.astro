@@ -1,12 +1,15 @@
 ---
-const {url, urlThumb, alt, caption} = Astro.props
+import Pic from './Pic.astro';
+import {fullImage} from '../utils/images.js';
+
+const {url, urlThumb, alt, caption, sizes} = Astro.props
 
 const urlRealThumb = urlThumb ? urlThumb : url;
 ---
 
-<a class="gallery" href={url}>
+<a class="gallery" href={await fullImage(url)}>
     <figure>
-        <img class="img-fluid" src={urlRealThumb} alt={alt}/>
+        <Pic class="img-fluid" src={urlRealThumb} alt={alt} sizes={sizes}/>
         {
             caption && (
                 <figcaption><small>{caption}</small></figcaption>

@@ -5,6 +5,7 @@ import Img from "../components/Img.astro";
 import ImgFullWidth from "../components/ImgFullWidth.astro";
 
 
+import Pic from "../components/Pic.astro";
 ---
 
     <ProjectLayout
@@ -40,17 +41,18 @@ import ImgFullWidth from "../components/ImgFullWidth.astro";
                         url="/img/projects/guthaus/podorys.png"
                         alt="Navrhovaný pôdorys bytu"
                         caption="Navrhovaný pôdorys bytu"
+                        sizes="(min-width: 768px) 67vw, 100vw"
                     />
                 </div>
 
                 <div class="col-12 col-md-8">
                     <div class="img-flip" data-time="800">
                         <figure>
-                            <img class="img-fluid" src="/img/projects/guthaus/render-obyvacia-izba-1.jpg" alt="Obývacia izba"/>
+                            <Pic class="img-fluid" src="/img/projects/guthaus/render-obyvacia-izba-1.jpg" alt="Obývacia izba" sizes="(min-width: 768px) 67vw, 100vw" loading="eager"/>
                             <figcaption><small>Obývacia izba</small></figcaption>
                         </figure>
                         <figure class="d-none">
-                            <img class="img-fluid" src="/img/projects/guthaus/render-obyvacia-izba-2.jpg" alt="Obývacia izba"/>
+                            <Pic class="img-fluid" src="/img/projects/guthaus/render-obyvacia-izba-2.jpg" alt="Obývacia izba" sizes="(min-width: 768px) 67vw, 100vw" loading="eager"/>
                             <figcaption><small>Obývacia izba</small></figcaption>
                         </figure>
                     </div>
@@ -72,6 +74,7 @@ import ImgFullWidth from "../components/ImgFullWidth.astro";
                         url="/img/projects/guthaus/render-spalna-1.jpg"
                         alt="Spálňa"
                         caption="Spálňa"
+                        sizes="(min-width: 768px) 67vw, 100vw"
                     />
                 </div>
             </div>
@@ -81,6 +84,7 @@ import ImgFullWidth from "../components/ImgFullWidth.astro";
                         url="/img/projects/guthaus/render-spalna-2.jpg"
                         alt="Spálňa"
                         caption="Spálňa"
+                        sizes="(min-width: 768px) 33vw, 100vw"
                     />
                 </div>
                 <div class="col-12 col-md-4 mt-n15vw">
@@ -88,6 +92,7 @@ import ImgFullWidth from "../components/ImgFullWidth.astro";
                         url="/img/projects/guthaus/render-kupelna-1.jpg"
                         alt="Kúpeľňa"
                         caption="Kúpeľňa"
+                        sizes="(min-width: 768px) 33vw, 100vw"
                     />
                 </div>
                 <div class="col-12 col-md-6 offset-md-2 mt-10vw">
@@ -95,6 +100,7 @@ import ImgFullWidth from "../components/ImgFullWidth.astro";
                         url="/img/projects/guthaus/render-kupelna-2.jpg"
                         alt="Kúpeľňa"
                         caption="Kúpeľňa"
+                        sizes="(min-width: 768px) 50vw, 100vw"
                     />
                 </div>
             </div>
@@ -105,6 +111,7 @@ import ImgFullWidth from "../components/ImgFullWidth.astro";
                         url="/img/projects/guthaus/render-chodba.jpg"
                         alt="Vstupná chodba"
                         caption="Vstupná chodba"
+                        sizes="(min-width: 768px) 67vw, 100vw"
                     />
                 </div>
             </div>

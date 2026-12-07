@@ -1,5 +1,7 @@
 ---
 import ProjectLayout from "../layouts/ProjectLayout.astro";
+import Pic from "../components/Pic.astro";
+import {fullImage} from "../utils/images.js";
 ---
 
 <ProjectLayout
@@ -29,25 +31,25 @@ import ProjectLayout from "../layouts/ProjectLayout.astro";
             posolstvo Umeleckej Besedy Slovenskej, ktoré chce inštitúcia odovzdávať. Koncept by mal vyvolať trvalý
             zážitok z daného miesta, aby sa o ňom rozprávalo a vzbudzovalo rozruch.</p>
 
-        <a class="gallery" href="/img/projects/umelka-grafika/umelka-citylight.png">
+        <a class="gallery" href={await fullImage("/img/projects/umelka-grafika/umelka-citylight.png")}>
             <figure>
-                <img class="img-fullwidth" src="/img/projects/umelka-grafika/umelka-citylight.png" alt=""/>
+                <Pic class="img-fullwidth" src="/img/projects/umelka-grafika/umelka-citylight.png" alt=""/>
             </figure>
         </a>
 
 
         <div class="img-flip" data-time="500">
             <figure>
-            <img class="img-fluid" src="/img/projects/umelka-grafika/umelka-logo-light.png" alt=""/>
+            <Pic class="img-fluid" src="/img/projects/umelka-grafika/umelka-logo-light.png" alt="" loading="eager"/>
             </figure>
             <figure class="d-none">
-            <img class="img-fluid" src="/img/projects/umelka-grafika/umelka-logo-red.png" alt=""/>
+            <Pic class="img-fluid" src="/img/projects/umelka-grafika/umelka-logo-red.png" alt="" loading="eager"/>
             </figure>
             <figure class="d-none">
-            <img class="img-fluid" src="/img/projects/umelka-grafika/umelka-logo-dark.png" alt=""/>
+            <Pic class="img-fluid" src="/img/projects/umelka-grafika/umelka-logo-dark.png" alt="" loading="eager"/>
             </figure>
             <figure class="d-none">
-            <img class="img-fluid" src="/img/projects/umelka-grafika/umelka-logo-black.png" alt=""/>
+            <Pic class="img-fluid" src="/img/projects/umelka-grafika/umelka-logo-black.png" alt="" loading="eager"/>
             </figure>
         </div>
 
@@ -57,9 +59,9 @@ import ProjectLayout from "../layouts/ProjectLayout.astro";
 
         <div class="row justify-content-end">
             <div class="col-12 col-md-8">
-                <a class="gallery" href="/img/projects/umelka-grafika/umelka-ticket.png">
+                <a class="gallery" href={await fullImage("/img/projects/umelka-grafika/umelka-ticket.png")}>
                     <figure>
-                        <img class="img-fluid" src="/img/projects/umelka-grafika/umelka-ticket.png" alt="Vstupenky do galérie"/>
+                        <Pic class="img-fluid" src="/img/projects/umelka-grafika/umelka-ticket.png" alt="Vstupenky do galérie" sizes="(min-width: 768px) 67vw, 100vw"/>
                         <figcaption><small>Vstupenky do galérie</small></figcaption>
                     </figure>
                 </a>
@@ -68,9 +70,9 @@ import ProjectLayout from "../layouts/ProjectLayout.astro";
         <div class="row">
 
             <div class="col-12 col-md-6">
-                <a class="gallery" href="/img/projects/umelka-grafika/umelka-bag.png">
+                <a class="gallery" href={await fullImage("/img/projects/umelka-grafika/umelka-bag.png")}>
                     <figure>
-                        <img class="img-fluid" src="/img/projects/umelka-grafika/umelka-bag.png" alt="Darčekové predmety - merch Umelky"/>
+                        <Pic class="img-fluid" src="/img/projects/umelka-grafika/umelka-bag.png" alt="Darčekové predmety - merch Umelky" sizes="(min-width: 768px) 50vw, 100vw"/>
                         <figcaption><small>Darčekové predmety - merch Umelky</small></figcaption>
                     </figure>
                 </a>
@@ -78,9 +80,9 @@ import ProjectLayout from "../layouts/ProjectLayout.astro";
         </div>
         <div class="row">
             <div class="col-12 offset-md-8 col-md-4 mt-n20vw">
-                <a class="gallery" href="/img/projects/umelka-grafika/umelka-notepad.png">
+                <a class="gallery" href={await fullImage("/img/projects/umelka-grafika/umelka-notepad.png")}>
                     <figure>
-                        <img class="img-fluid" src="/img/projects/umelka-grafika/umelka-notepad.png" alt="Darčekové predmety - merch Umelky"/>
+                        <Pic class="img-fluid" src="/img/projects/umelka-grafika/umelka-notepad.png" alt="Darčekové predmety - merch Umelky" sizes="(min-width: 768px) 33vw, 100vw"/>
                         <figcaption><small>Darčekové predmety - merch Umelky</small></figcaption>
                     </figure>
                 </a>

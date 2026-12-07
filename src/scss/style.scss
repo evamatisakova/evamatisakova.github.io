@@ -63,6 +63,11 @@ $navbar-dark-hover-color: rgba(255, 255, 255, .75);
   }
 }
 
+// optimalizované obrázky majú atribúty width/height (rezervujú miesto pri načítaní)
+img[data-opt] {
+  height: auto;
+}
+
 .navbar-brand {
   display: inline-block;
   padding: 0;

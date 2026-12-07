@@ -1,6 +1,7 @@
 ---
 import Layout from './Layout.astro';
 import Navbar from '../components/Navbar.astro';
+import Pic from '../components/Pic.astro';
 
 const {title, description, keywords, img, navColor, navBackground} = Astro.props
 ---
@@ -9,7 +10,7 @@ const {title, description, keywords, img, navColor, navBackground} = Astro.props
     {...{title, description, keywords}}
 >
     <header class="project" id="header">
-        <img class="main" src={img.src} alt={img.alt}/>
+        <Pic class="main" src={img.src} alt={img.alt} loading="eager" fetchpriority="high"/>
 
         <a href="#main">
             <img class="arrow" src="/img/arrow-light.svg" alt=""/>

@@ -1,6 +1,7 @@
 ---
 import ProjectLayout from "../layouts/ProjectLayout.astro";
 import Img from "../components/Img.astro";
+import Pic from "../components/Pic.astro";
 ---
 
 <ProjectLayout
@@ -31,16 +32,16 @@ import Img from "../components/Img.astro";
             <div class="col-12 col-md-4 offset-md-4 text-center">
                 <div class="img-flip" data-time="400">
                     <figure>
-                        <img class="img-fluid" src="/img/projects/identita-sk/1.png" alt=""/>
+                        <Pic class="img-fluid" src="/img/projects/identita-sk/1.png" alt="" sizes="(min-width: 768px) 33vw, 100vw" loading="eager"/>
                     </figure>
                     <figure class="d-none">
-                        <img class="img-fluid" src="/img/projects/identita-sk/2.png" alt=""/>
+                        <Pic class="img-fluid" src="/img/projects/identita-sk/2.png" alt="" sizes="(min-width: 768px) 33vw, 100vw" loading="eager"/>
                     </figure>
                     <figure class="d-none">
-                        <img class="img-fluid" src="/img/projects/identita-sk/3.png" alt=""/>
+                        <Pic class="img-fluid" src="/img/projects/identita-sk/3.png" alt="" sizes="(min-width: 768px) 33vw, 100vw" loading="eager"/>
                     </figure>
                     <figure class="d-none">
-                        <img class="img-fluid" src="/img/projects/identita-sk/4.png" alt=""/>
+                        <Pic class="img-fluid" src="/img/projects/identita-sk/4.png" alt="" sizes="(min-width: 768px) 33vw, 100vw" loading="eager"/>
                     </figure>
                 </div>
             </div>
@@ -48,21 +49,22 @@ import Img from "../components/Img.astro";
                 <Img
                         url="/img/projects/identita-sk/render1.png"
                         alt="Render"
+                        sizes="(min-width: 768px) 67vw, 100vw"
                 />
             </div>
             <div class="col col-md-12">
                 <div class="img-flip" data-time="500">
                     <figure>
-                        <img class="img-fluid" src="/img/projects/identita-sk/f1.png" alt=""/>
+                        <Pic class="img-fluid" src="/img/projects/identita-sk/f1.png" alt="" loading="eager"/>
                     </figure>
                     <figure class="d-none">
-                        <img class="img-fluid" src="/img/projects/identita-sk/f2.png" alt=""/>
+                        <Pic class="img-fluid" src="/img/projects/identita-sk/f2.png" alt="" loading="eager"/>
                     </figure>
                     <figure class="d-none">
-                        <img class="img-fluid" src="/img/projects/identita-sk/f3.png" alt=""/>
+                        <Pic class="img-fluid" src="/img/projects/identita-sk/f3.png" alt="" loading="eager"/>
                     </figure>
                     <figure class="d-none">
-                        <img class="img-fluid" src="/img/projects/identita-sk/f4.png" alt=""/>
+                        <Pic class="img-fluid" src="/img/projects/identita-sk/f4.png" alt="" loading="eager"/>
                     </figure>
                 </div>
             </div>
@@ -74,6 +76,7 @@ import Img from "../components/Img.astro";
                         url="/img/projects/identita-sk/detail1.png"
                         alt="Detail dvoch spojených modulov"
                         caption="Detail dvoch spojených modulov"
+                        sizes="(min-width: 768px) 17vw, 50vw"
                 />
             </div>
             <div class="col-6 offset-3 col-md-2 offset-md-0 text-center">
@@ -81,6 +84,7 @@ import Img from "../components/Img.astro";
                         url="/img/projects/identita-sk/detail2.png"
                         alt="Detail spojenia nohy"
                         caption="Detail spojenia nohy"
+                        sizes="(min-width: 768px) 17vw, 50vw"
                 />
             </div>
             <div class="col-6 offset-3 col-md-2 offset-md-0 text-center">
@@ -88,6 +92,7 @@ import Img from "../components/Img.astro";
                         url="/img/projects/identita-sk/detail3.png"
                         alt="Detail spojenia na cudzie pero"
                         caption="Detail spojenia na cudzie pero"
+                        sizes="(min-width: 768px) 17vw, 50vw"
                 />
             </div>
         </div>
@@ -103,6 +108,7 @@ import Img from "../components/Img.astro";
                 <Img
                         url="/img/projects/identita-sk/render2.png"
                         alt="Render"
+                        sizes="(min-width: 768px) 50vw, 100vw"
                 />
             </div>
         </div>

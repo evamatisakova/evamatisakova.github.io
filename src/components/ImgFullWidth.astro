@@ -1,10 +1,13 @@
 ---
-const {url, alt, caption} = Astro.props
+import Pic from './Pic.astro';
+import {fullImage} from '../utils/images.js';
+
+const {url, alt, caption, sizes} = Astro.props
 ---
 
-<a class="gallery" href={url}>
+<a class="gallery" href={await fullImage(url)}>
     <figure class="img-fullwidth">
-        <img src={url} alt={alt}/>
+        <Pic src={url} alt={alt} sizes={sizes}/>
         <figcaption>{caption}</figcaption>
     </figure>
 </a>

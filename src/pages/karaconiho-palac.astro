@@ -2,6 +2,7 @@
 import ProjectLayout from "../layouts/ProjectLayout.astro";
 import Img from "../components/Img.astro";
 import ImgFullWidth from "../components/ImgFullWidth.astro";
+import Pic from "../components/Pic.astro";
 ---
 
 <ProjectLayout
@@ -39,6 +40,7 @@ import ImgFullWidth from "../components/ImgFullWidth.astro";
                         url="/img/projects/karaconiho-palac/karaconiho-palac-1.jpg"
                         alt="Exteriér - telocvičňa s ihriskom"
                         caption="Exteriér - telocvičňa s ihriskom"
+                        sizes="(min-width: 768px) 67vw, 100vw"
                 />
             </div>
             <div class="col-12 col-md-8">
@@ -46,6 +48,7 @@ import ImgFullWidth from "../components/ImgFullWidth.astro";
                         url="/img/projects/karaconiho-palac/karaconiho-palac-2.jpg"
                         alt="Exteriér - ihrisko"
                         caption="Exteriér - ihrisko"
+                        sizes="(min-width: 768px) 67vw, 100vw"
                 />
             </div>
         </div>
@@ -73,6 +76,7 @@ import ImgFullWidth from "../components/ImgFullWidth.astro";
                         url="/img/projects/karaconiho-palac/karaconiho-palac-5.jpg"
                         alt="Vstup do jedálne"
                         caption="Vstup do jedálne"
+                        sizes="(min-width: 768px) 50vw, 100vw"
                 />
             </div>
             <div class="col-12 col-md-5 offset-md-1 mt-20vw">
@@ -80,6 +84,7 @@ import ImgFullWidth from "../components/ImgFullWidth.astro";
                         url="/img/projects/karaconiho-palac/karaconiho-palac-6.jpg"
                         alt="Jedáleň"
                         caption="Jedáleň"
+                        sizes="(min-width: 768px) 42vw, 100vw"
                 />
             </div>
         </div>
@@ -96,17 +101,15 @@ import ImgFullWidth from "../components/ImgFullWidth.astro";
                 <figure>
                     <div class="img-flip" data-time="1000">
                         <figure>
-                            <img class="img-fluid" src="/img/projects/karaconiho-palac/karaconiho-palac-8.jpg"
-                                 alt="Modulárny policový systém"
-                            />
+                            <Pic class="img-fluid" src="/img/projects/karaconiho-palac/karaconiho-palac-8.jpg"
+                                 alt="Modulárny policový systém" sizes="(min-width: 768px) 67vw, 100vw" loading="eager"/>
                             <figcaption>
                                 <small>Modulárny policový systém</small>
                             </figcaption>
                         </figure>
                         <figure class="d-none">
-                            <img class="img-fluid" src="/img/projects/karaconiho-palac/karaconiho-palac-9.jpg"
-                                 alt="Modulárny policový systém"
-                            />
+                            <Pic class="img-fluid" src="/img/projects/karaconiho-palac/karaconiho-palac-9.jpg"
+                                 alt="Modulárny policový systém" sizes="(min-width: 768px) 67vw, 100vw" loading="eager"/>
                             <figcaption>
                                 <small>Modulárny policový systém</small>
                             </figcaption>
