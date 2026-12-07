@@ -595,6 +595,8 @@ import Navbar from "../components/Navbar.astro";
             var loader = document.querySelector("#loader");
             var loaderSVG = document.querySelector("#loader svg");
 
+            if (!loaderSVG) return;
+
             loaderSVG.classList.add('hidden');
             setTimeout(() => {
                 loaderSVG.remove();

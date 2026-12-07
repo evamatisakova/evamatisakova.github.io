@@ -1,6 +1,9 @@
-// import SimpleLightbox from "simplelightbox";
-//
-// let gallery = new SimpleLightbox('a.gallery');
+import 'bootstrap/js/dist/collapse';
+import SimpleLightbox from 'simplelightbox';
+
+if (document.querySelector('a.gallery')) {
+    new SimpleLightbox('a.gallery');
+}
 
 const navbarCollapse = document.querySelector('.collapse.navbar-collapse');
 
