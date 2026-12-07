@@ -100,7 +100,6 @@ const lastScrollTop = document.body.scrollTop;
 const subheader = document.querySelector('header>h2');
 
 function invisibleHomepageHeaderElement(element, activeSection) {
-    console.log("invisibleHomepageHeaderElement", {activeSection}, element);
     if (element) {
         if (activeSection !== null) {
             element.classList.add('invisible');
@@ -136,10 +135,6 @@ addEventListener("scroll", (event) => {
 
     if (Math.abs(lastScrollTop - scrollTop) > 10) {
         const activeSection = sections.reduce((a, c) => {
-            // if((scrollTop + (window.innerHeight / 2) >= c.top && scrollTop + (window.innerHeight / 2) <= c.bottom)){
-            //     console.log(c.id, scrollTop + (window.innerHeight / 2), c.top, scrollTop + (window.innerHeight / 2), c.bottom);
-            // }
-
             return ((scrollTop + (window.innerHeight * (3 / 4)) >= c.top && scrollTop + (window.innerHeight * (1 / 4)) <= c.bottom) ? c : a)
         }, null);
 
@@ -181,10 +176,3 @@ Array.from(document.querySelectorAll(".img-flip")).forEach((flip) => {
 
     }, flip.dataset.time ?? 5000);
 })
-
-
-
-
-
-
-
