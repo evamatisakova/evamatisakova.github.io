@@ -1,5 +1,5 @@
 import 'bootstrap/js/dist/collapse';
-import SimpleLightbox from 'simplelightbox';
+import SimpleLightbox from 'simplelightbox/dist/simple-lightbox.esm';
 
 if (document.querySelector('a.gallery')) {
     new SimpleLightbox('a.gallery');
