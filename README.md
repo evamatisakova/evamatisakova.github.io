@@ -1,4 +1,4 @@
-# Portfólio – Eva Matišáková
+# Portfólio – Eva Kožárová
 
 Statický web s portfóliom interiérového, produktového a grafického dizajnu:
 <https://evamatisakova.github.io>

@@ -65,7 +65,7 @@ sips -s format jpeg -s formatOptions 90 -Z 1920 vstup.heic --out obyvacka-1.jpg
 1. Priprav obrázky podľa pravidiel vyššie.
 2. Vytvor `src/pages/<projekt>.astro` podľa podobného projektu, napr. `beluj.astro`.
 3. Vyplň v `ProjectLayout`:
-   - `title="Názov | Eva.Matisakova"`
+   - `title="Názov | Eva.Kozarova"`
    - `description` – jedinečný popis do 155 znakov
    - `keywords`
    - `img={{src: "/img/projects/<projekt>/main.jpg", alt: "..."}}`
