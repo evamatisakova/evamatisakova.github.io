@@ -78,7 +78,7 @@ img[data-opt] {
 }
 
 body {
-  font-family: "SpaceGrotesk";
+  font-family: "Inter", sans-serif;
   font-size: 1.5rem;
   color: #000000;
 }
@@ -265,11 +265,22 @@ nav {
   }
 }
 
+// názvy projektov pod náhľadmi na hlavnej stránke (16 px, popisky fotiek v projektoch majú 11 px)
+main:not(.project) figcaption {
+  font-size: 16px;
+  line-height: 20px;
+
+  small {
+    font-size: inherit;
+    line-height: inherit;
+  }
+}
+
 main.project {
   margin-top: -4.5rem;
   padding-top: 7rem;
 
-  // veľkosti textov: počítač 34 px nadpis a text, 21 px údaje a popisky; mobil všetko 17 px
+  // veľkosti textov: počítač 34 px nadpis a text, 21 px údaje; mobil všetko 17 px
   h1 {
     font-size: 17px;
     line-height: 21px;
@@ -299,6 +310,13 @@ main.project {
       font-size: 21px;
       line-height: 27px;
     }
+  }
+
+  // popisky pod obrázkami: 11 px všade (polovica pôvodných 21 px, na mobile menšie už nie je čitateľné)
+  figcaption,
+  figcaption small {
+    font-size: 11px;
+    line-height: 15px;
   }
 
   h1 small {
