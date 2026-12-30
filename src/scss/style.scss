@@ -269,20 +269,49 @@ main.project {
   margin-top: -4.5rem;
   padding-top: 7rem;
 
+  // veľkosti textov: počítač 34 px nadpis a text, 21 px údaje a popisky; mobil všetko 17 px
   h1 {
-    font-size: clamp(2.2rem, 12vw, 3rem);
+    font-size: 17px;
+    line-height: 21px;
+    margin-bottom: 1.5rem;
     @media (min-width: $breakpoint-tablet) {
-      font-size: 8vw;
+      font-size: 34px;
+      line-height: 37px;
       margin-bottom: 4rem;
     }
-
   }
 
   p {
+    font-size: 17px;
+    line-height: 20px;
     @media (min-width: $breakpoint-tablet) {
+      font-size: 34px;
+      line-height: 37px;
       margin-top: 5rem;
     }
+  }
 
+  small {
+    display: block;
+    font-size: 17px;
+    line-height: 20px;
+    @media (min-width: $breakpoint-tablet) {
+      font-size: 21px;
+      line-height: 27px;
+    }
+  }
+
+  h1 small {
+    display: inline;
+    font-size: inherit;
+    line-height: inherit;
+  }
+}
+
+.navbar-expand-lg .nav-link {
+  @media (min-width: 992px) {
+    font-size: 21px;
+    line-height: 36px; // zarovnané s logom
   }
 }
 
